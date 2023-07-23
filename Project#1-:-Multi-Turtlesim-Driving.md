@@ -1,4 +1,4 @@
-# P[#1](https://github.com/Robotisim/mobile_robotics_ROS2/issues/1) Multi Turtlsim Driving Simulation
+# P[#1](https://github.com/Robotisim/mobile_robotics_ROS2/issues/1) Multi Turtlesim Driving Simulation
 
 ### Running Final Form of Project
 - Build your workspace and source it ( assuming you are in worksapce root directory) , run the following command
