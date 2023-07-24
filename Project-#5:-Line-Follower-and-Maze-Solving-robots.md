@@ -3,6 +3,12 @@
 ### Project Overview
 This project consists of two key tasks: maze solving and line following, both performed by a Turtlebot3 robot in a simulated environment. The tasks are carried out using ROS2 (Robot Operating System 2) for communication between different components, and OpenCV for image processing in the line-following task.
 
+### Installing Dependencies
+- sudo apt install ros-humble-gazebo-ros-pkgs
+- sudo apt-get install ros-humble-turtlebot3-gazebo
+- sudo apt install python3-opencv
+
+
 ### Running the Project
 - Clone the repository into your ROS2 workspace (if not done already) using:
 ```

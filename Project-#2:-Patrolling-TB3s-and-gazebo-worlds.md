@@ -3,6 +3,10 @@
 ### Project Overview
 This ROS2 project simulates and controls multiple TurtleBot3 robots in a Gazebo environment. It demonstrates how to spawn multiple robots, launch them in a specific world, and control them to move in square trajectories.
 
+### Installing Dependencies
+- sudo apt install ros-humble-gazebo-ros-pkgs
+- sudo apt-get install ros-humble-turtlebot3-gazebo
+
 ### Running the Project
 - Clone the repository into your ROS2 workspace (if not done already) using:
 ```

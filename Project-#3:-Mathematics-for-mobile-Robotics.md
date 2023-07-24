@@ -2,6 +2,10 @@
 ### Project Overview
 This ROS2 project demonstrates the application of mathematics in mobile robotics by controlling a TurtleBot3 robot in a Gazebo environment. The project includes nodes for calculating acceleration, moving the robot in a circular path, and making the robot move to a specific goal in the x-y plane.
 
+### Installing Dependencies
+- sudo apt install ros-humble-gazebo-ros-pkgs
+- sudo apt-get install ros-humble-turtlebot3-gazebo
+
 ### Running the Project
 - Clone the repository into your ROS2 workspace (if not done already) using:
 ```

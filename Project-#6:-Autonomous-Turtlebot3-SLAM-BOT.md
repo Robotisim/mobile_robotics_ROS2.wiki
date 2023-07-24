@@ -1,5 +1,11 @@
 # Issue link [#6](https://github.com/Robotisim/mobile_robotics_ROS2/issues/6)
 
+### Installing Dependencies
+- sudo apt install ros-humble-gazebo-ros-pkgs
+- sudo apt-get install ros-humble-turtlebot3-gazebo
+- sudo apt-get install ros-humble-turtlebot3-navigation2
+- sudo apt-get install ros-humble-slam-toolbox
+- sudo apt install python3-opencv
 
 ### Project Overview
 This project focuses on the mapping and navigation of a maze by a Turtlebot3 robot in a simulated environment. The project tasks are carried out using ROS2 (Robot Operating System 2) for inter-node communication. The project leverages the SLAM (Simultaneous Localization and Mapping) toolbox for mapping, and the Navigation2 stack for autonomous navigation.
