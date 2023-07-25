@@ -11,21 +11,26 @@ This project consists of two key tasks: maze solving and line following, both pe
 
 ### Running the Project
 - Clone the repository into your ROS2 workspace (if not done already) using:
-```
-git clone https://github.com/Robotisim/mobile_robotics_ROS2.git
-```
+    ```
+    git clone -b running_projects https://github.com/Robotisim/mobile_robotics_ROS2.git
+    ```
 - Build your workspace and source it by running the following command (assuming you are in the workspace root directory):
-```
-colcon build && source install/setup.bash
-```
+    ```
+    colcon build && source install/setup.bash
+    ```
+- Export turtlebot3 model for each terminal
+    ```
+    export TURTLEBOT3_MODEL=waffle_pi
+    ```
+
 - Run Line Following
-```
-ros2 launch drive_tb3 p5_b_line_following.launch.py
-```
+    ```
+    ros2 launch drive_tb3 p5_b_line_following.launch.py
+    ```
 - Run Maze Solving
-```
-ros2 launch drive_tb3 p5_a_maze_solve.launch.py
-```
+    ```
+    ros2 launch drive_tb3 p5_a_maze_solve.launch.py
+    ```
 ### Nodes
 This project includes a node for driving the TurtleBot3 robots.
 - **p5_a_lidar_data_sub.cpp** :
