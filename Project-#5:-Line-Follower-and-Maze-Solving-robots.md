@@ -22,15 +22,18 @@ This project consists of two key tasks: maze solving and line following, both pe
     ```
     export TURTLEBOT3_MODEL=waffle_pi
     ```
-
-- Run Line Following
-    ```
-    ros2 launch drive_tb3 p5_b_line_following.launch.py
-    ```
 - Run Maze Solving
     ```
     ros2 launch drive_tb3 p5_a_maze_solve.launch.py
     ```
+- Run Line Following
+    ```
+    ros2 launch drive_tb3 p5_b_line_following.launch.py
+    ```
+- Line following is not going to work directly as there is a path that you have to change according to your system
+in the file **mobile_robotics_ROS2/drive_tb3/worlds/line_following.world** where ever you find (4 times) *uri-/home/luqman/robotisim_ws/src/mobile_robotics_ROS2/drive_tb3/models/meshes/base.dae -uri* . 
+ - Replace the path according to your system path
+
 ### Nodes
 This project includes a node for driving the TurtleBot3 robots.
 - **p5_a_lidar_data_sub.cpp** :
