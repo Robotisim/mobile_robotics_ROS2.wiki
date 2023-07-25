@@ -21,7 +21,7 @@ This project focuses on the mapping and navigation of a maze by a Turtlebot3 rob
     ```
 - Export turtlebot3 model for each terminal
     ```
-    echo "export TURTLEBOT3_MODEL=waffle_pi">> ~/.bashrc
+    export TURTLEBOT3_MODEL=waffle_pi
     ```
 - Perform Mapping of Maze Enviornment
     ```
@@ -33,7 +33,7 @@ This project focuses on the mapping and navigation of a maze by a Turtlebot3 rob
     ```
 - Perform Auto Maze Navigation ( Initial pose estimate and goals through **Node**)
     ```
-    ros2 run drive_tb3 p6_c_commander_api_go_to_pose.py
+    source install/setup.bash && ros2 run drive_tb3 p6_c_commander_api_go_to_pose.py
     ```
 ### Nodes
 This project includes two nodes for map creation and entity spawning.
