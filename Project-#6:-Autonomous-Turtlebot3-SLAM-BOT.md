@@ -22,6 +22,7 @@ This project focuses on the mapping and navigation of a maze by a Turtlebot3 rob
 - Export turtlebot3 model for each terminal
     ```
     export TURTLEBOT3_MODEL=waffle_pi
+    # echo "export TURTLEBOT3_MODEL=waffle_pi">> ~/.bashrc  #( if things are not working and giving error of tb3 model"
     ```
 - Perform Mapping of Maze Enviornment
     ```
