@@ -21,7 +21,7 @@ This ROS2 project demonstrates the application of mathematics in mobile robotics
     ```
 - Run complete project
     ```
-    ros2 launch drive_tb3 p3_a_maths.launch
+    ros2 launch drive_tb3 p3_a_maths.launch.py
     ```
 ### Nodes
 This project includes a node for driving the TurtleBot3 robots.
