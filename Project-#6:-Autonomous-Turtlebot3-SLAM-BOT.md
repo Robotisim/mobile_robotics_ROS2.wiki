@@ -25,11 +25,11 @@ This project focuses on the mapping and navigation of a maze by a Turtlebot3 rob
     ```
 - Perform Mapping of Maze Enviornment
     ```
-    ros2 launch drive_tb3 ros2 launch drive_tb3 p6_a_maze_mapping.launch.py
+    ros2 launch drive_tb3 p6_a_maze_mapping.launch.py
     ```
 - Perform Manual Maze Navigation ( Initial pose estimate and goals through **Rviz** )
     ```
-    ros2 launch drive_tb3 ros2 launch drive_tb3 p6_b_maze_navigation.launch.py
+    ros2 launch drive_tb3 p6_b_maze_navigation.launch.py
     ```
 - Perform Auto Maze Navigation ( Initial pose estimate and goals through **Node**)
     ```
