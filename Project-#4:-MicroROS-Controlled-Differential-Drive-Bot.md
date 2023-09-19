@@ -34,6 +34,7 @@ This projects runs on ESP32 using Platformio. We will drive our robot over WiFi 
 - Start Agent Wifi
     - Start Agent
         ```
+        source install/setup.bash
         ros2 run micro_ros_agent micro_ros_agent udp4 --port 8888
         ```
 
