@@ -1,9 +1,17 @@
 # Issue Link [#4](https://github.com/Robotisim/mobile_robotics_ROS2/issues/23)
 
-This projects runs on ESP32 using Platformio. We will drive our robot over WiFi
+This projects runs on ESP32 using Platformio. We will drive our robot over WiFi usinf MicroROS interface
+## Requirments 
+### Software
+- VScode
+- Platformfio extension
+- UBUNTU 22.04 LTS
+- ROS2 Humble
+
+### Hardware 
+- Diffirential drive robot from [Mobile robotics 3D printing P#1](https://github.com/Robotisim/mobile_robotics_3D_printing/tree/main/3d_print/P%231_wifi_bot)
 
 ### Installations
-- VScode and Platformfio extension
 - Clone repository 
     ```
     git clone -b running_projects https://github.com/Robotisim/mobile_robotics_ROS2.git
