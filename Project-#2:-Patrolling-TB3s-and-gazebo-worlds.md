@@ -20,6 +20,11 @@ This ROS2 project simulates and controls multiple TurtleBot3 robots in a Gazebo 
     ```
     export TURTLEBOT3_MODEL=waffle_pi
     ```
+- Submodules Initialize
+    ```
+    git submodule init
+    git submodule update
+    ```
 - Run complete project
     ```
     ros2 launch drive_tb3 p2_c_drive_sqaure_multi_tb3.launch.py
