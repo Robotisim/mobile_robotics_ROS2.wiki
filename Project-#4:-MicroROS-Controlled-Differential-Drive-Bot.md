@@ -28,7 +28,7 @@ This projects runs on ESP32 using Platformio. We will drive our robot over WiFi 
 - MicroROS Agent into a ROS2 workspace and build
     ```
     git clone -b humble https://github.com/micro-ROS/micro_ros_setup
-    colcon build
+    colcon build --parallel-workers 2
     ```
 - Build Agent 
     ```
