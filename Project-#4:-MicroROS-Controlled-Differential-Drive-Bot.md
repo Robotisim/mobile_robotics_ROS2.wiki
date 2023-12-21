@@ -17,6 +17,14 @@ This projects runs on ESP32 using Platformio. We will drive our robot over WiFi 
     git clone -b running_projects https://github.com/Robotisim/mobile_robotics_ROS2.git
     ```
 - Open MicroROS_bot package in Vscode to intiate Platformio
+- ROS package managers install
+    ```
+    sudo apt-get install python-pip
+    sudo pip install -U rosdep
+    sudo rosdep init
+    rosdep update
+    sudo pip install -U rosinstall vcstools rospkg
+    ```
 - MicroROS Agent into a ROS2 workspace and build
     ```
     git clone -b humble https://github.com/micro-ROS/micro_ros_setup
@@ -29,12 +37,13 @@ This projects runs on ESP32 using Platformio. We will drive our robot over WiFi 
     ros2 run micro_ros_setup build_agent.sh
     ```
 - Upload MicroROS based code into MicroController by pressing "->" on PlatformIO
-    - Verify your WiFi Credentials and IP address 
-
+- Start Agent Serial ( USB)
+  ```
+   ros2 run micro_ros_agent micro_ros_agent serial --dev /dev/ttyUSB0
+  ```
 - Start Agent Wifi
     - Start Agent
         ```
-        source install/setup.bash
         ros2 run micro_ros_agent micro_ros_agent udp4 --port 8888
         ```
 
